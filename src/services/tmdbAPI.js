@@ -15,8 +15,8 @@ const COLLECTION_IDS = [
   10, // Star Wars Collection
  173710,  // The Avengers Collection (4 movies)
   131296,  // Harry Potter Collection (8 movies)
-  295,     // Pirates of the Caribbean Collection (5 movies)
-  264,     // The Dark Knight Collection (3 movies)
+  295,      
+  264,      
   86066,   // Fast & Furious Collection (10 movies)
   125574,  // James Bond Collection (27 movies)
   528,     // Spider-Man Collection (8 movies)
